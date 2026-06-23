@@ -6,6 +6,7 @@ erDiagram
     USERS {
         int id PK
         string name
+        string username UK
         string email
         string password
         timestamp created_at
